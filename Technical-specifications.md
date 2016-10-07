@@ -1,5 +1,4 @@
-# Technical specifications
-## Technical constraints
-## Architecture
-## Frontend
-## Backend
+# Technical constraints
+# Architecture
+# Frontend
+# Backend
