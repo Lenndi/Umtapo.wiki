@@ -1,4 +1,16 @@
 # Technical constraints
+
+#Technical constraints
+
+## Installation environment
+* The application can be installed locally or in a remote server.
+* The application can be installed on Windows, OS X and Linux.
+* The local installation must be easy to setup (double click installer) even for a non technical person.
+
+## Data
+* Data must be persist locally in an embedded database
+* Data must be queryable with a full text search
+
 # Architecture
 # Frontend
 # Backend
