@@ -1,7 +1,5 @@
 # Technical constraints
 
-#Technical constraints
-
 ## Installation environment
 * The application can be installed locally or in a remote server.
 * The application can be installed on Windows, OS X and Linux.
