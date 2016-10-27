@@ -13,10 +13,24 @@
 # Frontend
 # Backend
 
+##Technologies used for back-end
+
+* Java 1.8
+* Spring Boot
+* Spring MVC (Webservice, Jackson ...)
+* Spring Data (HibernateSearch, Jpa ...)
+* H2 (Embedded database ...)
+* Lucene (Search engine)
+* Maven
+
+##Technologies used for back-end security
+
+* Spring security
+
 # Quality assurance
 
 ## Unit testing
-The objective is to attain 70% of code covprage on unit testing. All public method and input web services shall be tested.
+The objective is to attain 70% of code coverage on unit testing. All public method and input web services shall be tested.
 
 ## Code style
 The Angular2 subproject must respect official [Angular2 guideline](https://angular.io/styleguide). The Spring subproject must respect the [Spring Framework Code Style](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Code-Style). To avoid some particular cases, a 2% error margin is allowed.
