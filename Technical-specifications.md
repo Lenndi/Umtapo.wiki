@@ -18,7 +18,7 @@
 
 # Backend
 
-##Technologies used for back-end
+## Backend technologies
 
 * Java 1.8
 * Spring Boot
@@ -28,7 +28,7 @@
 * Lucene (Search engine)
 * Maven
 
-##Technologies used for back-end security
+## Backend security
 
 * Spring security
 
