@@ -10,7 +10,12 @@
 * Data must be queryable with a full text search
 
 # Architecture
+
 # Frontend
+
+* [Angular2](https://angular.io/)
+* [Materialize css](http://materializecss.com/)
+
 # Backend
 
 ##Technologies used for back-end
