@@ -1,20 +1,18 @@
-# Internationalization
+# Main process
 
-## Main process
-
-### Marking
+## Marking
 
 Cf. [https://angular.io/docs/ts/latest/cookbook/i18n.html#!#i18n-attribute](official Angular doc) for marking.
 
-### Generate translate sources files
+## Generate translate sources files
 
 ```npm run i18n```
 
-### Merge translation
+## Merge translation
 
 After translate source files completion : ```npm run i18n```
 
-## Change language
+# Change language
 
 In _main.ts_, change the following lines with new values
 ```
