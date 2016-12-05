@@ -1,1 +1,1 @@
-* /libraries
+* [/libraries](https://github.com/Lenndi/Umtapo/wiki/Libraries)
