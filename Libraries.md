@@ -1,1 +1,1 @@
-# libraries/{id}
+# GET libraries/{id}
