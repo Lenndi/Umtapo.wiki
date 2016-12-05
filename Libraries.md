@@ -2,17 +2,17 @@
 
 Return library informations.
 
-*  **URL Params**
+### URL Params
 
-   **Required:**
+#### Required
  
    `id=[integer]` Library id in database.
 
-* **Data Params**
+#### Data Params
 
   None
 
-* **Success Response:**
+### Success Response
 
   * **Code:** 200 <br>
     **Content:** `{
@@ -24,9 +24,7 @@ Return library informations.
         borrowDuration : 30,
         currency : "€"}`
  
-* **Error Response:**
+### Error Response
 
   * **Code:** 404 NOT FOUND <br>
     **Content:** `{ error : "Library does not exist" }`
-
-* **Notes:**
