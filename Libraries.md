@@ -1,15 +1,32 @@
-# GET libraries/:id
+## GET libraries/:id
 
-## parameters
+Return library informations.
 
-### required
+*  **URL Params**
 
-### optional
+   **Required:**
+ 
+   `id=[integer]` Library id in database.
 
-## responses
+* **Data Params**
 
-### success
+  None
 
-### error
+* **Success Response:**
 
-## notes
+  * **Code:** 200 <br>
+    **Content:** `{
+        id : 1,
+        name : "My village library",
+        shelfMarkNb : 3,
+        useDeweyClassification : true,
+        subscriptionDuration : 365,
+        borrowDuration : 30,
+        currency : "€"}`
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br>
+    **Content:** `{ error : "Library does not exist" }`
+
+* **Notes:**
