@@ -12,7 +12,7 @@ Return all borrowers records;
 
   * **Code:** 200 <br>
     **Content:** 
-[
+`[
   {
     "id": 1,
     "name": "azd",
@@ -71,7 +71,7 @@ Return all borrowers records;
     "loans": [],
     "library": null
   }
-]
+]`
   * **Code:** 204 <br>
     **Content:** `{ message : "No record found" }`
  
