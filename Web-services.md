@@ -3,3 +3,4 @@ Please use the [web service template](https://github.com/Lenndi/Umtapo/wiki/Web-
 * [/libraries](https://github.com/Lenndi/Umtapo/wiki/Libraries)
 * [/records](https://github.com/Lenndi/Umtapo/wiki/Records)
 * [/borrowers](https://github.com/Lenndi/Umtapo/wiki/Borrower)
+* [/items](https://github.com/Lenndi/Umtapo/wiki/Items)
