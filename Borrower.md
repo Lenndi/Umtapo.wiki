@@ -5,13 +5,13 @@ Optional : pagination.
 
 ### URL Params
 
-### Path Params
-Optional (page, size) : Pagination
-Optional contains : LIKE ‘%contains’ : search borrowers with name contains "contains" letters
-
 #### Required
 
 ### Filters
+
+`page=[number]` Page to return.
+`size=[number]` Number of borrowers per page.
+`name=[string]` Search borrowers with name containing term.
 
 ### Success Response
 
