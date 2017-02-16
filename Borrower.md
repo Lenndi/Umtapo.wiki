@@ -1,92 +1,83 @@
 ## GET borrowers
 
-Return all borrowers records;
-Optional : pagination.
-
-### URL Params
-
-#### Required
+Return borrowers.
 
 ### Filters
 
 `page=[number]` Page to return.
+
 `size=[number]` Number of borrowers per page.
+
 `name=[string]` Search borrowers with name containing term.
 
 ### Success Response
 
   * **Code:** 200 <br>
     **Content:** 
+```javascript
 {
   "content": [
     {
-      "id": 3,
-      "name": "lalala",
+      "idIdentify": 1,
+      "id": 1,
+      "name": "Michel Test",
       "comment": null,
-      "birthday": "2016-11-30T00:00:00Z",
+      "birthday": "2016-11-30T01:00:00+01:00",
       "quota": 3,
       "emailOptin": true,
       "address": {
-        "id": 3,
-        "address1": "azd",
-        "address2": "azdzd",
-        "zip": "sqd",
-        "city": "azdd",
-        "phone": "azazd",
-        "email": "azd@azd.com"
+        "idIdentify": 2,
+        "id": 1,
+        "address1": "3 rue des Poules",
+        "address2": "Étage 2",
+        "zip": "72000",
+        "city": "Le Mans",
+        "phone": "0243813894",
+        "email": "michel.test@test.com"
       },
-      "subscriptions": [
-        {
-          "id": 3,
-          "start": "2016-12-06T00:00:00Z",
-          "end": "2015-12-25T20:42:34.117Z",
-          "contribution": 12,
-          "borrower": null,
-          "library": null
-        }
-      ],
-      "loans": [],
+      "subscriptions": null,
       "library": null
     },
     {
-      "id": 4,
-      "name": "lalala",
+      "idIdentify": 3,
+      "id": 2,
+      "name": "Michel Test",
       "comment": null,
-      "birthday": "2016-11-30T00:00:00Z",
+      "birthday": "2016-11-30T01:00:00+01:00",
       "quota": 3,
       "emailOptin": true,
       "address": {
-        "id": 4,
-        "address1": "azd",
-        "address2": "azdzd",
-        "zip": "sqd",
-        "city": "azdd",
-        "phone": "azazd",
-        "email": "azd@azd.com"
+        "idIdentify": 4,
+        "id": 2,
+        "address1": "3 rue des Poules",
+        "address2": "Étage 2",
+        "zip": "72000",
+        "city": "Le Mans",
+        "phone": "0243813894",
+        "email": "michel.test@test.com"
       },
-      "subscriptions": [
-        {
-          "id": 4,
-          "start": "2016-12-06T00:00:00Z",
-          "end": "2015-12-25T20:42:34.117Z",
-          "contribution": 12,
-          "borrower": null,
-          "library": null
-        }
-      ],
-      "loans": [],
+      "subscriptions": null,
       "library": null
     }
   ],
-  "last": true,
-  "totalPages": 1,
-  "totalElements": 2,
-  "sort": null,
-  "number": 0,
-  "size": 0,
+  "last": false,
+  "totalPages": 2,
+  "totalElements": 4,
+  "sort": [
+    {
+      "direction": "ASC",
+      "property": "id",
+      "ignoreCase": false,
+      "nullHandling": "NATIVE",
+      "ascending": true
+    }
+  ],
+  "numberOfElements": 2,
   "first": true,
-  "numberOfElements": 2
+  "size": 2,
+  "number": 0
 }
+```
   * **Code:** 204 <br>
     **Content:** `{ message : "No record found" }`
  
@@ -94,54 +85,53 @@ Optional : pagination.
 
   * **Code:** 503 SERVICE UNAVAILABLE <br>
 
-
-
-
 ## GET borrowers/:id
 
-Return one borrower record;
+Return a borrower by id.
 
 ### URL Params
 
-id=[integer] borrower id in database.
-
 #### Required
 
-### Filters
+id=[integer] borrower id in database.
 
 ### Success Response
 
   * **Code:** 200 <br>
     **Content:** 
-`{
+```javascript
+{
+  "idIdentify": 1,
+  "id": 1,
+  "name": "Michel Test",
+  "comment": null,
+  "birthday": "2016-11-30T00:00:00Z",
+  "quota": 3,
+  "emailOptin": true,
+  "address": {
+    "idIdentify": 2,
     "id": 1,
-    "name": "azd",
-    "comment": null,
-    "birthday": 1483574400,
-    "quota": 1,
-    "emailOptin": null,
-    "address": {
+    "address1": "3 rue des Poules",
+    "address2": "Étage 2",
+    "zip": "72000",
+    "city": "Le Mans",
+    "phone": "0243813894",
+    "email": "michel.test@test.com"
+  },
+  "subscriptions": [
+    {
+      "idIdentify": 3,
       "id": 1,
-      "address1": "adz",
-      "address2": "azd",
-      "zip": "azd",
-      "city": "azd",
-      "phone": "azd",
-      "email": "azd@gmail.com"
-    },
-    "subscriptions": [
-      {
-        "id": 1,
-        "start": 1484179200,
-        "end": 1485907200,
-        "contribution": "azd",
-        "borrower": 1,
-        "library": null
-      }
-    ],
-    "loans": [],
-    "library": null
-  }`
+      "start": "2016-12-06T00:00:00Z",
+      "end": "2017-12-25T00:00:00Z",
+      "contribution": 32,
+      "borrower": null,
+      "library": null
+    }
+  ],
+  "library": null
+}
+```
   * **Code:** 204 <br>
     **Content:** `{ message : "No record found" }`
  
