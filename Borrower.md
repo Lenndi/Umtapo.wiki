@@ -10,6 +10,10 @@ Return borrowers.
 
 `name=[string]` Search borrowers with name containing term.
 
+`email=[string]` Search borrowers with email containing term.
+
+`id=[number]` Search borrowers by id.
+
 ### Success Response
 
   * **Code:** 200 <br>
