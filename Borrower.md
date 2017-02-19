@@ -2,17 +2,29 @@
 
 Return borrowers.
 
+### URL params
+
+#### Optional
+
+`name=[string]` Search borrowers with name containing term.
+
+`id=[number]` Search borrowers by id.
+
 ### Filters
 
 `page=[number]` Page to return.
 
 `size=[number]` Number of borrowers per page.
 
-`name=[string]` Search borrowers with name containing term.
+`email=[string]` Filter borrowers with email containing term.
 
-`email=[string]` Search borrowers with email containing term.
+`name=[string]` Filter borrowers with name containing term.
 
-`id=[number]` Search borrowers by id.
+`city=[string]` Filter borrowers with city containing term.
+
+`sort=[string]` Sort borrowers by term (ie: id).
+
+`order`=[desc|asc]` Order the sort parameter - asc by default.
 
 ### Success Response
 
