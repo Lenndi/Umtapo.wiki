@@ -24,7 +24,7 @@ Return borrowers.
 
 `sort=[string]` Sort borrowers by term (ie: id).
 
-`order`=[desc|asc]` Order the sort parameter - asc by default.
+`order=[desc|asc]` Order the sort parameter - asc by default.
 
 ### Success Response
 
